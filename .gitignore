@@ -1,0 +1,8 @@
+# Arduino output
+output/
+*.hex
+*.elf
+*.bin
+
+# VS Code settings (opsional, jika tidak ingin setting editor ikut terupload)
+.vscode/
